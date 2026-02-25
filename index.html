@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Basmala Usama | Data Analyst</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* ===== Reset ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #eef2ff, #c7d2fe);
+      color: #1f2937;
+      line-height: 1.7;
+    }
+
+    /* ===== Hero ===== */
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    header h1 {
+      font-size: 2.6rem;
+      margin-bottom: 1rem;
+    }
+
+    header span {
+      color: #6366f1;
+    }
+
+    /* ===== Sections ===== */
+    section {
+      padding: 4rem 8%;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      margin-bottom: 2rem;
+      color: #4338ca;
+      position: relative;
+      display: inline-block;
+    }
+
+    h2::after {
+      content: "";
+      position: absolute;
+      width: 50%;
+      height: 4px;
+      background: linear-gradient(to right, #6366f1, #a5b4fc);
+      left: 0;
+      bottom: -8px;
+      border-radius: 10px;
+    }
+
+    /* ===== Glass Card ===== */
+    .card {
+      background: rgba(255, 255, 255, 0.6);
+      backdrop-filter: blur(14px);
+      border-radius: 26px;
+      padding: 3rem;
+      margin-bottom: 3rem;
+      border: 1px solid rgba(255,255,255,0.3);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 30px 60px rgba(99,102,241,0.25);
+    }
+
+    /* ===== Profile Card ===== */
+    .profile-card {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 2rem;
+      align-items: center;
+      margin-bottom: 3rem;
+    }
+
+    .profile-card img {
+      width: 140px;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #6366f1;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .profile-card .role {
+      color: #6366f1;
+      font-weight: 500;
+      margin-bottom: 0.5rem;
+    }
+
+    /* ===== Projects ===== */
+    .project {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 2rem;
+      align-items: center;
+      margin-bottom: 3rem;
+    }
+
+    .project img {
+      width: 100%;
+      border-radius: 18px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease;
+    }
+
+    .project img:hover {
+      transform: scale(1.05);
+    }
+
+    /* ===== Footer ===== */
+    footer p {
+      text-align: center;
+      padding: 2rem;
+      background: #4f46e5;
+      color: white;
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.1rem;
+      }
+
+      section {
+        padding: 3rem 6%;
+      }
+
+      .card {
+        padding: 2rem;
+      }
+
+      .profile-card {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .profile-card img {
+        margin: auto;
+      }
+
+      .project {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div>
+    <h1>Hello, I'm <span>Basmala Usama</span></h1>
+    <p>Aspiring Data Analyst turning numbers into meaningful stories</p>
+  </div>
+</header>
+
+<section>
+  <div class="card">
+    <h2>Portfolio</h2>
+
+    <!-- Profile -->
+    <div class="profile-card">
+      <img src="IMG-20241016-WA0021.jpg" alt="Basmala Usama Photo">
+      <div>
+        <h3>Basmala Usama</h3>
+        <p class="role">Aspiring Data Analyst</p>
+        <p>
+          I enjoy transforming data into dashboards and insights
+          that help organizations make confident, data-driven decisions.
+        </p>
+      </div>
+    </div>
+
+    <!-- Dashboard 1 -->
+    <div class="project">
+      <img src="Screenshot 2026-01-23 185731.png" alt="Excel Sales Dashboard">
+      <div>
+        <h3>Excel – Sales Dashboard</h3>
+        <p>
+          Interactive dashboard built on 500,000 transactions,
+          focusing on revenue analysis, order trends, and KPIs.
+        </p>
+      </div>
+    </div>
+
+    <!-- Dashboard 2 -->
+    <div class="project">
+      <img src="Screenshot 2026-02-22 235725.png" alt="Power BI Revenue Dashboard">
+      <div>
+        <h3>Power BI – Revenue & Margin</h3>
+        <p>
+          Built using Power Query and data modeling,
+          designed to clearly communicate revenue insights.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h2>Let’s Work Together</h2>
+    <p>📧 basmala.usama.da@gmail.com</p>
+    <p>🔗 linkedin.com/in/basmala-usama</p>
+  </div>
+</section>
+
+<footer>
+  <p>Your business goals become my priorities.</p>
+</footer>
+
+</body>
+</html>
